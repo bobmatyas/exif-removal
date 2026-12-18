@@ -5,9 +5,15 @@
  * Author:          Bob Matyas
  * Author URI:      https://www.bobmatyas.com
  * Text Domain:     exif-remover
+<<<<<<< HEAD
  * Version:         1.0.4
  * Requires at least: 7.1
  * Tested up to:      7.2
+=======
+ * Version:         1.0.5
+ * Requires at least: 6.9
+ * Tested up to:      7.0
+>>>>>>> 1b2b4da (bump version)
  * License:         GPL-2.0-or-later
  * License URI:     https://www.gnu.org/licenses/gpl-2.0.html
  *
