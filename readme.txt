@@ -1,8 +1,8 @@
 === EXIF Remover ===
 Contributors: lastsplash
 Tags: exif, images
-Requires at least: 6.9
-Tested up to: 7.1
+Requires at least: 7.1
+Tested up to: 7.2
 Requires PHP: 8.2
 Stable tag: 1.0.4
 License: GPLv2 or later
@@ -39,7 +39,7 @@ It should as long as your host has the Imagick or GD libraries installed. I have
 == Changelog ==
 
 = 1.0.4 =
-* Tested up to WordPress 7.1.
+* Tested up to WordPress 7.2.
 
 = 1.0.3 - 07/04/26 =
 - Indicate compatibility with WordPress v7.0
